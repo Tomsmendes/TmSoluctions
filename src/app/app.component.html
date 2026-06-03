@@ -1,0 +1,17 @@
+<h1>Olá Mundo, Angular!</h1>
+
+<p>Teste</p>
+
+<button (click)="mostrar()" >-></button>
+
+<div *ngIf="pag; else spag" >
+    <app-newcomponent ></app-newcomponent>
+    <app-parent-teste [name]="userName" [userData]="userData" ></app-parent-teste>
+</div>
+
+<ng-template #spag >
+    <h1>Erro</h1>
+</ng-template>
+
+
+
