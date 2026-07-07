@@ -1,8 +1,7 @@
-* {
-    padding: 10px;
-    text-align: center;
+.container {
+    min-height: 70vh;
 }
 
-button {
-    margin-left: 47%;
+p {
+    color: black ;
 }

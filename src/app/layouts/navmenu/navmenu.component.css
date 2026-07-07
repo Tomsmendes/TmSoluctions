@@ -1,0 +1,30 @@
+.link {
+  display: flex;
+  padding: 1em;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.link li {
+  margin-right: 1.5em;
+  list-style: none;
+
+}
+
+.link a {
+  padding: .1em .3em;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  transition: .4s;
+}
+
+a:hover {
+  color: rgb(0, 8, 26);
+}
+
+
+

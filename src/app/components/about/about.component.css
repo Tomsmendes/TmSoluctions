@@ -1,0 +1,27 @@
+.about {
+  padding: 80px 20px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  max-width: 1000px;
+  text-align: center;
+}
+
+.about h2 {
+  color: rgb(42, 109, 255);
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  opacity: 5.98;
+  color: rgb(42, 109, 255);
+}
+

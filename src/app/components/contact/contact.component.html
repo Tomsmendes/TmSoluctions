@@ -1,0 +1,57 @@
+<section id="contact" class="contact">
+
+  <div class="image-container">
+    <app-image [url]="image2"></app-image>
+  </div>
+
+  <form class="contact-form" (ngSubmit)="onSubmit(form)" #form="ngForm">
+
+    <h3>Contactos</h3>
+
+    <!-- Nome -->
+    <input
+      type="text"
+      name="nome"
+      placeholder="Nome"
+      ngModel
+      required
+      #nome="ngModel"
+    />
+
+    <div style="color: red;" *ngIf="submitted && nome.invalid">
+      Nome é obrigatório
+    </div>
+
+    <!-- Email -->
+    <input
+      type="email"
+      name="email"
+      placeholder="Email"
+      ngModel
+      required
+      email
+      #email="ngModel"
+    />
+
+    <div style="color: red;" *ngIf="submitted && email.invalid">
+      Email inválido ou vazio
+    </div>
+
+    <!-- Mensagem -->
+    <textarea
+      name="mensagem"
+      placeholder="Mensagem"
+      ngModel
+      required
+      #mensagem="ngModel"
+    ></textarea>
+
+    <div style="color: red;" *ngIf="submitted && mensagem.invalid">
+      Mensagem é obrigatória
+    </div>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+
+</section>

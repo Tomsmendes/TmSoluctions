@@ -1,0 +1,44 @@
+.services {
+  padding: 100px 50px;
+  text-align: center;
+  background: #f9fbff;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: rgb(42, 109, 255);
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 300px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+  transition: 0.3s;
+  border-top: 4px solid transparent;
+}
+
+.card h3 {
+  color: rgb(42, 109, 255);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.15);
+  border-top: 4px solid rgb(42, 109, 255);
+}

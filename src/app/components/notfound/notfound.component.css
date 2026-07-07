@@ -1,0 +1,37 @@
+.notfound {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #2a5298;
+  color: white;
+  padding: 20px;
+}
+
+.notfound h1 {
+  font-size: 70px;
+  margin: 0;
+}
+
+.notfound h2 {
+  margin: 10px 0;
+}
+
+.notfound p {
+  font-size: 14px;
+  opacity: 0.8;
+  max-width: 300px;
+  color: #ddd;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: white;
+  color: #2a5298;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}

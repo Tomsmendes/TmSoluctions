@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-root',
@@ -6,18 +7,11 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  userName = 'Tomás Mendes';
-
-  userData = {
-    email: 'tomas@gmail.com',
-    role: 'Admin'
-  }
 
   pag: boolean = false
 
-  title = 'ProjectTEste';
+  title = 'TmSoluctions';
 
-  mostrar(): void {
-    this.pag = !this.pag
-  } 
+  constructor(public router: Router) {}
+
 }

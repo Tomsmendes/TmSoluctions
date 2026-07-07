@@ -1,0 +1,31 @@
+<!-- LOADING -->
+<div *ngIf="loading" style="text-align:center; margin:20px;">
+  <p>A carregar imagens...</p>
+</div>
+
+<!-- CARDS -->
+<div class="cards" *ngIf="!loading">
+
+  <div class="card" *ngFor="let img of images">
+
+    <img [src]="'https://picsum.photos/id/' + img.id + '/500/300'" />
+
+    <h3>{{ img.author }}</h3>
+
+  </div>
+
+</div>
+
+<!-- PAGINAÇÃO -->
+<div style="text-align:center; margin:20px;">
+
+  <button (click)="prevPage()" [disabled]="filter.page === 0">
+    Anterior
+  </button>
+
+  <button (click)="nextPage()" 
+          [disabled]="(filter.page + 1) * filter.limit >= allImages.length">
+    Próximo
+  </button>
+
+</div>
